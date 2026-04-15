@@ -1,0 +1,11 @@
+2019-04-11 22:21:07 - [ WARN] - Principal:51 - Error al introducir la opcion.
+2019-04-11 22:21:39 - [ WARN] - Procesos:100 - El email ya existe
+2019-04-11 22:24:55 - [ WARN] - Principal:51 - Error al introducir la opcion.
+2019-04-11 22:30:09 - [ WARN] - Principal:ejecutar:51 - Error al introducir la opcion.
+2019-04-11 22:30:10 - [ WARN] - Principal:ejecutar:51 - Error al introducir la opcion.
+2019-04-11 22:33:02 - [ WARN] - Principal - Metodo:ejecutar - Error al introducir la opcion.
+2019-04-11 22:33:42 - [ WARN] - Principal - Metodo:ejecutar - Error al introducir la opcion.
+2019-04-11 22:34:11 - [ WARN] - Principal - Metodo:ejecutar - Error al introducir la opcion.
+2019-04-12 10:31:33 - [ WARN] - Principal - Metodo:ejecutar - Error al introducir la opcion.
+2019-04-12 10:31:43 - [ WARN] - Procesos - Metodo:ejecutarNada - La opción introducida no tiene un proceso asociado
+2019-04-12 10:32:26 - [ WARN] - Procesos - Metodo:validarEmail - El email ya existe

@@ -1,0 +1,41 @@
+
+2019-04-11 22:21:05 - [ INFO] - Principal:33 - Se inicia la Aplicacion
+2019-04-11 22:21:07 - [ WARN] - Principal:51 - Error al introducir la opcion.
+2019-04-11 22:21:39 - [ WARN] - Procesos:100 - El email ya existe
+2019-04-11 22:22:03 - [ INFO] - Procesos:78 - Se ha guardado el archivo solicitudes.txt
+2019-04-11 22:22:03 - [ INFO] - Principal:40 - Finaliza la ejecucion de la Aplicacion
+2019-04-11 22:24:54 - [ INFO] - Principal:33 - Se inicia la Aplicacion
+2019-04-11 22:24:55 - [ WARN] - Principal:51 - Error al introducir la opcion.
+2019-04-11 22:24:59 - [ INFO] - Procesos:79 - Se ha guardado el archivo solicitudes.txt
+2019-04-11 22:24:59 - [ INFO] - Principal:40 - Finaliza la ejecucion de la Aplicacion
+2019-04-11 22:27:42,317 - [ INFO] - Principal:33 - Se inicia la Aplicacion
+2019-04-11 22:27:43,771 - [ INFO] - Procesos:79 - Se ha guardado el archivo solicitudes.txt
+2019-04-11 22:27:43,772 - [ INFO] - Principal:40 - Finaliza la ejecucion de la Aplicacion
+2019-04-11 22:28:00,606 - [ INFO] - Principal:33 - Se inicia la Aplicacion
+2019-04-11 22:28:03,913 - [ INFO] - Procesos:79 - Se ha guardado el archivo solicitudes.txt
+2019-04-11 22:28:03,913 - [ INFO] - Principal:40 - Finaliza la ejecucion de la Aplicacion
+2019-04-11 22:30:08 - [ INFO] - Principal:33 - Se inicia la Aplicacion
+2019-04-11 22:30:09 - [ WARN] - Principal:51 - Error al introducir la opcion.
+2019-04-11 22:30:10 - [ WARN] - Principal:51 - Error al introducir la opcion.
+2019-04-11 22:30:14 - [ INFO] - Procesos:79 - Se ha guardado el archivo solicitudes.txt
+2019-04-11 22:30:14 - [ INFO] - Principal:40 - Finaliza la ejecucion de la Aplicacion
+2019-04-11 22:32:59 - [ INFO] - Principal:33 - Se inicia la Aplicacion
+2019-04-11 22:33:02 - [ WARN] - Principal:51 - Error al introducir la opcion.
+2019-04-11 22:33:13 - [ INFO] - Procesos:79 - Se ha guardado el archivo solicitudes.txt
+2019-04-11 22:33:13 - [ INFO] - Principal:40 - Finaliza la ejecucion de la Aplicacion
+2019-04-11 22:33:38 - [ INFO] - Principal:33 - Se inicia la Aplicacion
+2019-04-11 22:33:42 - [ WARN] - Principal:51 - Error al introducir la opcion.
+2019-04-11 22:33:50 - [ INFO] - Procesos:79 - Se ha guardado el archivo solicitudes.txt
+2019-04-11 22:33:50 - [ INFO] - Principal:40 - Finaliza la ejecucion de la Aplicacion
+2019-04-11 22:34:03 - [ INFO] - Principal:33 - Se inicia la Aplicacion
+2019-04-11 22:34:11 - [ WARN] - Principal:51 - Error al introducir la opcion.
+2019-04-11 22:36:50 - [ INFO] - Procesos:79 - Se ha guardado el archivo solicitudes.txt
+2019-04-11 22:36:50 - [ INFO] - Principal:40 - Finaliza la ejecucion de la Aplicacion
+2019-04-12 10:31:29 - [ INFO] - Principal:33 - Se inicia la Aplicacion
+2019-04-12 10:31:33 - [ WARN] - Principal:51 - Error al introducir la opcion.
+2019-04-12 10:31:43 - [ WARN] - Procesos:88 - La opción introducida no tiene un proceso asociado
+2019-04-12 10:32:15 - [ INFO] - Procesos:50 - Se ha agregado un usuario
+2019-04-12 10:32:26 - [ WARN] - Procesos:101 - El email ya existe
+2019-04-12 10:32:41 - [ INFO] - Procesos:50 - Se ha agregado un usuario
+2019-04-12 10:32:48 - [ INFO] - Procesos:79 - Se ha guardado el archivo solicitudes.txt
+2019-04-12 10:32:48 - [ INFO] - Principal:40 - Finaliza la ejecucion de la Aplicacion
